@@ -11,3 +11,9 @@ log/
 # Datasets
 data/
 datasets/
+
+# Secrets
+.env
+*.pem
+*.key
+credentials*
